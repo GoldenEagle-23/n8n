@@ -8,7 +8,7 @@ packages:
 catalog:
   '@langchain/anthropic': 0.3.26
   '@langchain/community': 0.3.50
-  '@langchain/core': 0.3.68
+  '@langchain/core': 0.3.80
   '@langchain/openai': 0.6.16
   '@n8n/typeorm': 0.3.20-15
   '@n8n_io/ai-assistant-sdk': 1.17.0
@@ -41,7 +41,7 @@ catalog:
   mime-types: 3.0.1
   mysql2: 3.15.0
   nanoid: 3.3.8
-  nodemailer: 7.0.10
+  nodemailer: 7.0.11
   picocolors: 1.0.1
   reflect-metadata: 0.2.2
   rimraf: 6.0.1
